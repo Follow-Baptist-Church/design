@@ -3,7 +3,7 @@
  "layout": "files",
  "createdOnFiles": {
   "v": 1,
-  "at": "2026-12-11T05:05:40Z"
+  "at": "2026-12-11T14:45:00Z"
  },
  "title": "Follow Church design system",
  "namespace": "FollowChurch",
@@ -32,43 +32,43 @@
    "files": {
     "follow-logo-circle.png": {
      "name": "follow-logo-circle.png",
-     "blob": "2fb940f182f1833c872b10bc0333714f",
+     "blob": "e316ea9b499b54d1e224935340125f2d",
      "size": 48469,
      "type": "image/png"
     },
     "follow-logo-circle-white.png": {
      "name": "follow-logo-circle-white.png",
-     "blob": "656b4fa545c4d5b589129c958003ca29",
+     "blob": "85a9f61d0bbb1575dcb085c6071389ff",
      "size": 84745,
      "type": "image/png"
     },
     "follow-logo-stacked.png": {
      "name": "follow-logo-stacked.png",
-     "blob": "de5236ad4b0cc1cbe5da0aa77a24174c",
+     "blob": "30c685f41e671cf80b88371a35c38e04",
      "size": 78974,
      "type": "image/png"
     },
     "follow-logo-stacked-white.png": {
      "name": "follow-logo-stacked-white.png",
-     "blob": "d515cee69978ce4764463572e5554c1e",
+     "blob": "2cb34631ef8991f6a63cd515cec62db4",
      "size": 73334,
      "type": "image/png"
     },
     "follow-logo-horizontal.png": {
      "name": "follow-logo-horizontal.png",
-     "blob": "dc33dfec46eaf50562912a48f82ee6d2",
+     "blob": "3a70a2e24382c0d33b7a0b84615cc3b3",
      "size": 101242,
      "type": "image/png"
     },
     "follow-wordmark.png": {
      "name": "follow-wordmark.png",
-     "blob": "410c8ef91a33b6cac45d65bd24e626d8",
+     "blob": "95e65c9c2d714c8762190777ad3f746e",
      "size": 64935,
      "type": "image/png"
     },
     "follow-circle-symbol.png": {
      "name": "follow-circle-symbol.png",
-     "blob": "f42200c684b3518cdff7fdb5da7b80e9",
+     "blob": "9060e87eba5c23b41bc8004bdb84389b",
      "size": 8962,
      "type": "image/png"
     }
@@ -87,55 +87,33 @@
    "files": {
     "follow-kids-circle-teal.png": {
      "name": "follow-kids-circle-teal.png",
-     "blob": "91463bd820b8fdd595341a5d9c783629",
+     "blob": "7054c67b9a83d7a557f9834fd7f4783f",
      "size": 351276,
      "type": "image/png"
     },
     "follow-youth-green.png": {
      "name": "follow-youth-green.png",
-     "blob": "382b6e7ab391f86a266b077c1713b659",
+     "blob": "3b57698c8717aeb57ba0846d646994c2",
      "size": 142263,
      "type": "image/png"
     },
     "follow-mens-ministry.png": {
      "name": "follow-mens-ministry.png",
-     "blob": "9418b737d0b228f90c26963841493e53",
+     "blob": "8b63177f055bf9fef3ccfde296a6e1ff",
      "size": 34270,
      "type": "image/png"
     },
     "follow-womens-ministry.png": {
      "name": "follow-womens-ministry.png",
-     "blob": "90b6603b0f4fdc8342dede723d221d4d",
+     "blob": "05943c847121d71f4c4028a0ef674ab2",
      "size": 47245,
      "type": "image/png"
     },
     "follow-bless-collective.png": {
      "name": "follow-bless-collective.png",
-     "blob": "45185edbf8371bf6a198e7c92f3c9db5",
+     "blob": "3320b69e98bc7953826a4717cee97769",
      "size": 69015,
      "type": "image/png"
-    }
-   }
-  },
-  "Brand guides": {
-   "name": "Brand guides",
-   "tile": "s",
-   "order": [
-    "follow-brand-guide-v2.01-2025.pdf",
-    "follow-brand-guide-v1.0-2019.pdf"
-   ],
-   "files": {
-    "follow-brand-guide-v2.01-2025.pdf": {
-     "name": "follow-brand-guide-v2.01-2025.pdf",
-     "blob": "2d077249c1aacc62b432a7f71d875f49",
-     "size": 848115,
-     "type": "application/pdf"
-    },
-    "follow-brand-guide-v1.0-2019.pdf": {
-     "name": "follow-brand-guide-v1.0-2019.pdf",
-     "blob": "9f34ff325a6c2a5d8eabf8a67f3206cf",
-     "size": 1089890,
-     "type": "application/pdf"
     }
    }
   },
@@ -157,61 +135,61 @@
    "files": {
     "seniors-ministry-green.png": {
      "name": "seniors-ministry-green.png",
-     "blob": "9102a786e3a603f8ceb995efced785f7",
+     "blob": "c1375a65e216293db5ed82f5ccf14b16",
      "size": 242009,
      "type": "image/png"
     },
     "rubies-green.png": {
      "name": "rubies-green.png",
-     "blob": "406ab121f533ed5c8556d5f491faf7ee",
+     "blob": "f7d8569b41e824597dd9cb6847d8f23e",
      "size": 44566,
      "type": "image/png"
     },
     "young-adults-green.png": {
      "name": "young-adults-green.png",
-     "blob": "f4c708872606eb65ecfc82684f08b276",
+     "blob": "4932cfec3fa0a2f6a422b0e5c34c3067",
      "size": 112269,
      "type": "image/png"
     },
     "little-followers-creche-green.png": {
      "name": "little-followers-creche-green.png",
-     "blob": "99605b34046535ed4c504645838c454a",
+     "blob": "69deb459f4dc36a57cd04e00496861e9",
      "size": 173040,
      "type": "image/png"
     },
     "age-and-stage-white.png": {
      "name": "age-and-stage-white.png",
-     "blob": "c2b321f884c63db2c1fa5f335647257d",
+     "blob": "6cc5225d04754435fa226a522f5de96f",
      "size": 83659,
      "type": "image/png"
     },
     "follow-central.png": {
      "name": "follow-central.png",
-     "blob": "f3cdb76bfb17f011c36f2ea5b12e4a8e",
+     "blob": "59fc205513e3f92a79e9970d33719a3e",
      "size": 146354,
      "type": "image/png"
     },
     "asone-clusters.png": {
      "name": "asone-clusters.png",
-     "blob": "e80d0b228531e1070341aec619dcf485",
+     "blob": "e34b33d93bd46b861469ddfa73da0e4c",
      "size": 138464,
      "type": "image/png"
     },
     "asone-leadership-podcast.png": {
      "name": "asone-leadership-podcast.png",
-     "blob": "268713809f7ebaf48cb6e89ddfc8d39c",
+     "blob": "567d0124ab8b5046b10d3cb23d8951b5",
      "size": 72573,
      "type": "image/png"
     },
     "asone-text.png": {
      "name": "asone-text.png",
-     "blob": "302285c41faed92640983ba0ab0eccb6",
+     "blob": "264c207815fb7a582fc638d84b14ce72",
      "size": 48919,
      "type": "image/png"
     },
     "asone-stamp.png": {
      "name": "asone-stamp.png",
-     "blob": "a7fdd9073e221da08c90ed17c8d83bc3",
+     "blob": "b039239ea4e5d8b589dab15f6f230403",
      "size": 81884,
      "type": "image/png"
     }
@@ -228,21 +206,43 @@
    "files": {
     "pattern-rings.svg": {
      "name": "pattern-rings.svg",
-     "blob": "d52e79a8d42671cd064e4ed6726c111e",
-     "size": 3729,
+     "blob": "c5703aad21c6be4cd28dcbe478f86ab9",
+     "size": 3700,
      "type": "image/svg+xml"
     },
     "pattern-dot-grid.svg": {
      "name": "pattern-dot-grid.svg",
-     "blob": "7b56df18e8d54a55f6b60e9c2dd45f78",
-     "size": 7315,
+     "blob": "f2bf378d301c7dc1dc4c427e1277c9cc",
+     "size": 7148,
      "type": "image/svg+xml"
     },
     "pattern-dot-triangle.svg": {
      "name": "pattern-dot-triangle.svg",
-     "blob": "3375ec34a9b9140f8ef0460cd6f824d0",
-     "size": 52281,
+     "blob": "4ac250185ebaca0c6c390c7c46980907",
+     "size": 52222,
      "type": "image/svg+xml"
+    }
+   }
+  },
+  "Brand guides": {
+   "name": "Brand guides",
+   "tile": "s",
+   "order": [
+    "follow-brand-guide-v2.01-2025.pdf",
+    "follow-brand-guide-v1.0-2019.pdf"
+   ],
+   "files": {
+    "follow-brand-guide-v2.01-2025.pdf": {
+     "name": "follow-brand-guide-v2.01-2025.pdf",
+     "blob": "19cf2f11a505af1ae699547212073ff0",
+     "size": 848115,
+     "type": "application/pdf"
+    },
+    "follow-brand-guide-v1.0-2019.pdf": {
+     "name": "follow-brand-guide-v1.0-2019.pdf",
+     "blob": "25977d256b3f52b3ff2ff6eff1b322ad",
+     "size": 1089890,
+     "type": "application/pdf"
     }
    }
   }
@@ -253,8 +253,8 @@
  },
  "lastChange": {
   "by": "Claude",
-  "at": "2026-12-11T14:40:00Z",
+  "at": "2026-12-11T14:45:00Z",
   "via": "Claude Code",
-  "note": "Small logos (under 25mm or 120px) use the F circle symbol, not the full circle logo."
+  "note": "Rebuilt from the Follow-Baptist-Church/design repo after the earlier copy went missing: tokens, brand book, design brief, Claude guide, sub-brands, legacy 2019, cover, and every logo, ministry mark, pattern and brand guide."
  }
 }

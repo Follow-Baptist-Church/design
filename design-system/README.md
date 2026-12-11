@@ -4,7 +4,7 @@ The Follow Baptist Church brand as tokens, rules and assets. It's built from the
 
 Public-facing brand page for church members: `site/` (the "Follow brand basics" artifact, https://claude.ai/artifact/Lg3kW1DabHVCBXmQ7tp2Xq).
 
-Live, browsable version: the "Follow Church design system" artifact in Claude (https://claude.ai/artifact/RrLcR8MKTCxHA3K4HU9NVx).
+Live, browsable version: the "Follow Church design system" artifact in Claude (https://claude.ai/artifact/Mac81HWv1fw4c1WXAM5x2D).
 
 ## What's here
 
