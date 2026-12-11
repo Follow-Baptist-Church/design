@@ -2,6 +2,8 @@
 
 The Follow Baptist Church brand as tokens, rules and assets. It's built from the **Follow Brand Guide V2.01 (2025)** and the 2021 logo files (SharePoint › FOLLOWCHURCHADMIN › MEDIA › BRANDING).
 
+Public-facing brand page for church members: `site/` (the "Follow brand basics" artifact, https://claude.ai/artifact/Lg3kW1DabHVCBXmQ7tp2Xq).
+
 Live, browsable version: the "Follow Church design system" artifact in Claude (https://claude.ai/artifact/RrLcR8MKTCxHA3K4HU9NVx).
 
 ## What's here
@@ -9,10 +11,12 @@ Live, browsable version: the "Follow Church design system" artifact in Claude (h
 | Path | What |
 | --- | --- |
 | `project/README.md` | The brand book: tone of voice, logo rules, colour pairings, type, patterns. Start here. |
-| `project/sub-brands.md` | Follow Kids, Youth, Men's, Women's, Follow Bless Collective (bless.org.au). |
+| `project/sub-brands.md` | Every ministry mark: Kids, Little Followers, Youth, Young Adults, Men's, Women's, Seniors, Rubies, Age and Stage, Follow Central, AsONE, Follow Bless Collective (bless.org.au). |
+| `project/design-brief.md` | How to request a design, every format and size, layout recipes, accessibility and pre-send checklists. |
+| `project/using-with-claude.md` | Rules for AI agents and ready-made prompts. |
 | `project/legacy-2019.md` | The 2019 guide and what changed (Follow Green #8CC440 → #00AD7D). |
 | `project/tokens.json` | Every colour (light and dark), type style, spacing and radius, each with a usage note. |
-| `project/assets/` | Logos, sub-brand marks and both brand guide PDFs. |
+| `project/assets/` | Logos, sub-brand and ministry marks, the three brand patterns (SVG) and both brand guide PDFs. |
 | `project/components/Cover/` | The system's cover. |
 | `css/follow-church.css` | The tokens as CSS custom properties and `.text-*` classes, generated from `tokens.json`. |
 

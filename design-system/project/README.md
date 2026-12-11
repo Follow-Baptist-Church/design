@@ -71,13 +71,13 @@ Real people from church life, mid-moment: worship, serving, conversation. On pos
 
 ## Patterns
 
-Three patterns, used **sparingly and with discretion**:
+Three patterns, used **sparingly and with discretion**. The vector files are in `assets/Patterns/`:
 
-1. Concentric arcs.
-2. A loose dot-and-dash grid.
-3. A fine dot field.
+1. **Rings** (`pattern-rings.svg`): five concentric rings.
+2. **Dot grid** (`pattern-dot-grid.svg`): a grid of dots with some half-dots.
+3. **Dot triangle** (`pattern-dot-triangle.svg`): fine dots filling a right-angled triangle.
 
-They're drawn in a light (usually `mint-green`) on white, or in a dark's own tint over that dark. Use one pattern per piece, in a corner or along an edge, never behind body text.
+They're drawn in a light (usually `mint-green`) on white, or in a dark's own tint over that dark. Use one pattern per piece, small, in a corner or along an edge, and never behind body text. Each SVG has a single fill to recolour; don't rotate, outline or stack them.
 
 ## Putting it together
 
@@ -96,6 +96,11 @@ Consistent fonts, colours and layout keep it recognisable while staying playful,
 
 Spacing runs in 8px steps (`space-2` to `space-8`). Corners are small: `radius-sm` for buttons and inputs, `radius-md` for cards and panels. `radius-full` is for the brand's circles: the circle logo, discs and dots. These scales aren't in the guide; they're derived from its layouts.
 
-## Sub-brands
+## Sub-brands and ministries
 
-Follow Kids, Follow Youth, Men's and Women's ministries, and Follow Bless Collective (bless.org.au) each have their own mark. See the **Sub-brands** section and `assets/Sub-brands/`.
+Follow Kids, Little Followers, Follow Youth, Young Adults, Men's and Women's ministries, Seniors, Rubies, Age and Stage, Follow Central, AsONE and Follow Bless Collective (bless.org.au) each have their own mark. See the **Sub-brands** section, `assets/Sub-brands/` and `assets/Ministries/`.
+
+## Making things
+
+- **Design brief:** how to request a design, every format and size, layout recipes and pre-send checklists.
+- **Using with Claude:** rules for AI agents and ready-made prompts.

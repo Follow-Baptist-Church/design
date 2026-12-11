@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Follow brand basics</title>
+<meta name="claude:search" content="A short public brand reference for Follow Baptist Church: logos to open and save, the colour palette with click-to-copy hex codes, type, tone of voice, the three brand patterns, ministry logos and the common design sizes. Bright colour blocks in Follow Green, navy, mint and yellow, like a church brand guide or style sheet.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday and warm: a church noticeboard handout, short and friendly
+   IDEA the Follow brand guide's own pages: big colour blocks, one light with one dark
+   PICTURE hero of brand blocks (green slab, navy, mint, yellow disc) holding the circle logo and a dot pattern
+   COLOUR white ground, Purple Taupe ink, Follow Green lead, Navy support, Sunshine Yellow accent; night is taupe-black
+   TYPE Geomanist where installed, Montserrat 500/700/400 otherwise
+   LAYOUT laptop: title band left over blocks right, then full-width sections; phone: title, blocks, sections stacked */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1F1B1E);--raised:light-dark(#fff,#2A2529);--tint:light-dark(#DBF0E8,#2A2529);--ink:light-dark(#473D45,#fff);--muted:light-dark(#5f5f5f,#B8B0B6);--line:light-dark(#D1D6E8,#473D45);--link:light-dark(#1E4F87,#00AD7D);--green:#00AD7D;--navy:#1E4F87;--mint:#DBF0E8;--sun:#FFC945;--taupe:#473D45}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Geomanist","Montserrat",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--link)}
+img{max-width:100%;display:block}
+h1,h2,h3{font-weight:500;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,6vw,64px)}
+h2{font-size:clamp(28px,3.4vw,40px)}
+h3{font-size:18px;font-weight:700;letter-spacing:0}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(40px,5vw,72px);padding-inline:max(5vw,16px)}
+.band+.band{border-top:1px solid var(--line)}
+.tinted{background:var(--tint);border-top:0!important}
+.lede{font-size:18px;max-width:58ch;color:var(--muted);margin-top:12px}
+.head{display:flex;flex-wrap:wrap;gap:8px 32px;align-items:end;justify-content:space-between;margin-bottom:28px}
+.head p{max-width:52ch;color:var(--muted)}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);overflow-x:auto}
+nav img{width:40px;height:40px;flex:none}
+nav a{flex:none;text-decoration:none;color:var(--ink);font-weight:500;font-size:15px;padding:10px 2px}
+nav a:hover{color:var(--link)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px;align-items:center}
+.hero .say{display:grid;gap:20px}
+.mission{font-weight:700;font-size:18px}
+.mission span{font-weight:400;color:var(--muted)}
+.blocks{position:relative;aspect-ratio:5/4;width:100%}
+.blocks>*{position:absolute}
+.b1{left:0;top:0;width:44%;height:86%;background:var(--green);border-radius:0 0 8px 8px}
+.b2{left:48%;top:30%;width:28%;height:44%;background:var(--navy);border-radius:8px}
+.b3{left:80%;top:8%;width:20%;height:92%;background:var(--mint)}
+.b4{left:54%;top:2%;width:20%;aspect-ratio:1;border-radius:50%;background:var(--sun)}
+.b5{left:7%;top:50%;width:30%}
+.blogo{left:8%;top:10%;width:28%;filter:drop-shadow(0 2px 0 rgba(0,0,0,.08))}
+.b6{left:50%;bottom:0;width:26%}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}
+.tile{background:var(--raised);border:1px solid var(--line);border-radius:8px;display:grid;grid-template-rows:auto 1fr auto;overflow:hidden}
+.tile .art{aspect-ratio:4/3;display:grid;place-items:center;padding:20px;background:#fff}
+.tile .art.dark{background:var(--taupe)}
+.tile .art img{max-height:100%;width:auto;object-fit:contain}
+.tile .txt{padding:12px 14px 0}
+.tile .txt small{color:var(--muted);font-size:13px;display:block}
+.acts{display:flex;gap:6px;padding:10px 14px 14px;flex-wrap:wrap}
+.btn{font:inherit;font-size:14px;font-weight:700;min-height:40px;padding:8px 14px;border-radius:4px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;white-space:nowrap}
+.btn:hover{border-color:var(--green)}
+.btn[hidden]{display:none}
+.btn.main{background:var(--green);border-color:var(--green);color:#000}
+:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px 32px;margin-top:28px}
+.rules div{border-top:3px solid var(--green);padding-top:10px}
+.rules p{color:var(--muted);font-size:15px;margin-top:4px}
+.pairs{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.pair{display:grid;grid-template-columns:1fr 1fr;border-radius:8px;overflow:hidden;min-height:180px;border:1px solid var(--line)}
+.sw{all:unset;cursor:pointer;padding:16px;display:flex;flex-direction:column;justify-content:space-between;gap:10px}
+.sw:focus-visible{outline:3px solid var(--link);outline-offset:-3px}
+.sw b{font-size:40px;font-weight:500;line-height:1}
+.sw span{font-size:13px;font-weight:500;line-height:1.35}
+.sw em{font-style:normal;font-weight:700}
+.solo{grid-template-columns:1fr}
+.note{font-size:14px;color:var(--muted);margin-top:16px;max-width:70ch}
+.types{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+.types div{border:1px solid var(--line);border-radius:8px;padding:20px;background:var(--raised)}
+.types .eg{display:block;margin:6px 0 10px;line-height:1.1}
+.types p{color:var(--muted);font-size:15px}
+.voice{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.voice div{padding:20px;border-radius:8px;color:#fff}
+.voice div:nth-child(1){background:var(--navy)}
+.voice div:nth-child(2){background:#3D6E70}
+.voice div:nth-child(3){background:#A83D52}
+.voice div:nth-child(4){background:var(--taupe)}
+.voice q{display:block;font-size:20px;font-weight:500;line-height:1.25;margin-top:10px}
+.voice p{font-size:15px;margin-top:8px;opacity:.92}
+.house{margin-top:24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:8px 32px;padding:0;list-style:none}
+.house li{padding-left:22px;position:relative}
+.house li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;border-radius:50%;background:var(--green)}
+.pats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.pats .art{aspect-ratio:1;padding:28px;background:#fff}
+.pats .art img{width:100%;height:100%;object-fit:contain}
+.pats .art.on{background:#3D6E70}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:700}
+td.n{white-space:nowrap;font-variant-numeric:tabular-nums}
+.check{columns:2 260px;column-gap:40px;padding:0;margin:0;list-style:none}
+.check li{break-inside:avoid;padding:8px 0 8px 30px;position:relative;border-bottom:1px solid color-mix(in srgb,var(--line) 70%,transparent)}
+.check li::before{content:"";position:absolute;left:0;top:11px;width:16px;height:16px;border:2px solid var(--green);border-radius:4px}
+footer{background:var(--taupe);color:#fff}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:center}
+footer a{color:#fff}
+footer .tag{font-weight:700;font-size:13px;letter-spacing:.12em}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);background:var(--taupe);color:#fff;padding:10px 16px;border-radius:4px;font-weight:500;opacity:0;transition:.2s;pointer-events:none;z-index:9}
+.toast.on{opacity:1;transform:translateX(-50%)}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.blocks{order:2}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:8px 6px}}
+@media(prefers-reduced-motion:reduce){.toast{transition:none}}
+</style>
+</head>
+<body>
+<nav aria-label="Sections"><div class="wrap">
+<img src="thumbs/follow-circle-symbol.png" alt="Follow">
+<a href="#logos">Logos</a><a href="#colours">Colours</a><a href="#type">Type</a><a href="#voice">Voice</a><a href="#patterns">Patterns</a><a href="#ministries">Ministries</a><a href="#sizes">Sizes</a><a href="#checklist">Checklist</a>
+</div></nav>
+
+<header class="band"><div class="wrap hero">
+<div class="say">
+<h1>Follow brand basics.</h1>
+<p class="lede">Everything you need to make a slide, flyer or post that looks and sounds like Follow: our logos, colours, type and voice, on one page.</p>
+<p class="mission">Follow Jesus, in our community, for his glory! <span>Our mission</span></p>
+<div><a class="btn main" href="#logos">Get the logos</a></div>
+</div>
+<div class="blocks" aria-hidden="true">
+<div class="b1"></div><div class="b3"></div><div class="b2"></div><div class="b4"></div>
+<img class="blogo" src="thumbs/follow-logo-circle-white.png" alt="">
+<img class="b5" src="patterns/pattern-dot-grid.svg" alt="">
+<img class="b6" src="patterns/pattern-rings.svg" alt="">
+</div>
+</div></header>
+
+<section class="band" id="logos"><div class="wrap">
+<div class="head"><h2>Logos.</h2><p>Use the files as they are. Open one at full size to save it. Need an AI or EPS file? Ask the church office.</p></div>
+<div class="grid" id="mainLogos"></div>
+<div class="rules">
+<div><h3>Give it room</h3><p>Leave clear space of at least a quarter of the logo's height all round.</p></div>
+<div><h3>Not too small</h3><p>At least 10mm wide in print, 80px on screen.</p></div>
+<div><h3>Leave it alone</h3><p>No recolouring, stretching, outlines, shadows or cropping.</p></div>
+<div><h3>Green or white</h3><p>Grey or green logos on light backgrounds, white logos on dark colour or photos.</p></div>
+</div>
+</div></section>
+
+<section class="band tinted" id="colours"><div class="wrap">
+<div class="head"><h2>Colours.</h2><p>Pair one dark with one light. Tap a colour to copy its code.</p></div>
+<div class="pairs" id="pairs"></div>
+<p class="note">Our green changed in 2025: it's now <strong>#00AD7D</strong>. If you see lime green (#8CC440) in an old file, swap it for the new one. Text on green, yellow or orange should be black, not white.</p>
+</div></section>
+
+<section class="band" id="type"><div class="wrap">
+<div class="head"><h2>Type.</h2><p>We use <strong>Geomanist</strong>. If you don't have it (Canva, Google Docs, the web), use <a href="https://fonts.google.com/specimen/Montserrat">Montserrat</a>, which is free.</p></div>
+<div class="types">
+<div><small>Headlines</small><span class="eg" style="font-size:40px;font-weight:500">Worship Jesus.</span><p>Medium weight, large, ending in a full stop.</p></div>
+<div><small>Small headlines</small><span class="eg" style="font-size:24px"><b>Serve together.</b> Every Sunday.</span><p>Bold mixed with Book, medium size. Good for calls to action.</p></div>
+<div><small>Body and footers</small><span class="eg" style="font-size:16px">Tell us a bit about yourself and we'll help you connect.</span><p>Regular weight. Footers in <b style="letter-spacing:.12em;font-size:13px">SPACED CAPITALS</b>.</p></div>
+</div>
+</div></section>
+
+<section class="band" id="voice"><div class="wrap">
+<div class="head"><h2>How we sound.</h2><p>Write like a friend talking to a friend. Every piece should feel all four of these.</p></div>
+<div class="voice">
+<div><h3>Conversational</h3><q>Let's serve together.</q><p>A person talking, never a robot.</p></div>
+<div><h3>Approachable</h3><q>Tell us a bit about yourself.</q><p>Simple words and a warm welcome.</p></div>
+<div><h3>Empathetic</h3><q>Whatever this week held, you're welcome here.</q><p>Thoughtful about who's reading.</p></div>
+<div><h3>Encouraging</h3><q>Think big, believe big, live big.</q><p>Lift people up.</p></div>
+</div>
+<ul class="house">
+<li>Short headlines that end in a full stop.</li>
+<li>One clear next step with a short link, like go.follow.church/serve.</li>
+<li>Australian spelling: colour, organise.</li>
+<li>Skip insider words, or explain them.</li>
+</ul>
+</div></section>
+
+<section class="band tinted" id="patterns"><div class="wrap">
+<div class="head"><h2>Patterns.</h2><p>A little goes a long way: one pattern per piece, small, tucked into a corner or edge, never behind words.</p></div>
+<div class="pats" id="pats"></div>
+</div></section>
+
+<section class="band" id="ministries"><div class="wrap">
+<div class="head"><h2>Ministry logos.</h2><p>Use the ministry's logo as the hero and sign off with the Follow logo. No logo for your group? Don't make one: put the group's name next to the Follow logo.</p></div>
+<div class="grid" id="minLogos"></div>
+<p class="note">Follow Kids uses its own teal (#2DBDB6) and AsONE Clusters its own yellow (#F9C614). Everything else uses Follow Green. Follow Bless Collective is our community care arm at <a href="https://bless.org.au">bless.org.au</a>.</p>
+</div></section>
+
+<section class="band" id="sizes"><div class="wrap">
+<div class="head"><h2>Common sizes.</h2><p>Make the Sunday slide first, then adapt it.</p></div>
+<div class="scroll"><table>
+<thead><tr><th>What</th><th>Size</th><th>Tip</th></tr></thead>
+<tbody id="sizeRows"></tbody>
+</table></div>
+</div></section>
+
+<section class="band tinted" id="checklist"><div class="wrap">
+<div class="head"><h2>Before you share it.</h2><p>A quick check saves a reprint.</p></div>
+<ul class="check">
+<li>The green is the new green (#00AD7D)</li>
+<li>One dark and one light colour, easy to read</li>
+<li>Geomanist or Montserrat only</li>
+<li>Follow logo included, with room around it</li>
+<li>Dates, times and links checked by someone else</li>
+<li>Everyone pictured is happy to be shown (and parents for kids)</li>
+<li>Right size for where it's going</li>
+<li>Saved to the right SharePoint media folder</li>
+</ul>
+</div></section>
+
+<footer class="band"><div class="wrap">
+<div><p class="tag">FOLLOW BAPTIST CHURCH</p><p style="margin-top:6px">Questions, approvals or the full brand guide: ask the church office.</p></div>
+<p><a href="https://www.follow.church">www.follow.church</a> · @followbaptistchurch</p>
+</div></footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+{
+const main=[
+ ["follow-logo-circle.png","Circle logo","Our main logo"],
+ ["follow-logo-circle-white.png","Circle logo, white","For dark colour and photos",1],
+ ["follow-logo-stacked.png","Stacked","Grey, for light backgrounds"],
+ ["follow-logo-stacked-white.png","Stacked, white","For dark backgrounds",1],
+ ["follow-logo-horizontal.png","Horizontal","For wide spaces"],
+ ["follow-wordmark.png","Wordmark","Just the word"],
+ ["follow-circle-symbol.png","Symbol","Profile pictures and icons"]];
+const mins=[
+ ["follow-kids-circle-teal.png","Follow Kids","Kids teal"],
+ ["little-followers-creche-green.png","Little Followers","Creche, under Kids"],
+ ["follow-youth-green.png","Follow Youth","FY mark"],
+ ["young-adults-green.png","Young Adults",""],
+ ["follow-mens-ministry.png","Men's ministry",""],
+ ["follow-womens-ministry.png","Women's ministry",""],
+ ["seniors-ministry-green.png","Seniors ministry",""],
+ ["rubies-green.png","Rubies","Mums' ministry"],
+ ["age-and-stage-white.png","Age and Stage","White only: dark backgrounds",1],
+ ["follow-central.png","Follow Central",""],
+ ["asone-leadership-podcast.png","AsONE Leadership Podcast",""],
+ ["asone-clusters.png","AsONE Clusters",""],
+ ["asone-stamp.png","AsONE stamp","For small spaces"],
+ ["follow-bless-collective.png","Follow Bless Collective","bless.org.au"]];
+const tile=([f,n,s,dark])=>`<div class="tile"><div class="art${dark?" dark":""}"><img src="thumbs/${f}" alt="${n}" loading="lazy"></div><div class="txt"><h3>${n}</h3><small>${s||"&nbsp;"}</small></div><div class="acts"><a class="btn" href="logos/${f}" target="_blank" rel="noopener">Full size</a><button class="btn dl" data-f="${f}" hidden>Download</button></div></div>`;
+document.getElementById("mainLogos").innerHTML=main.map(tile).join("");
+document.getElementById("minLogos").innerHTML=mins.map(tile).join("");
+
+const pairs=[
+ [["Navy Blue","#1E4F87"],["Light Blue","#C9DEF2"]],
+ [["Navy Blue","#1E4F87"],["Lavender","#D1D6E8"]],
+ [["Burnt Red","#A83D52"],["Pink","#FFDBDB"]],
+ [["Burnt Red","#A83D52"],["Pastel Orange","#FFE0C9"]],
+ [["Myrtle Green","#3D6E70"],["Mint Green","#DBF0E8"]],
+ [["Purple Taupe","#473D45"],["Soft Yellow","#FFEBAF"]],
+ [["Follow Green","#00AD7D","#000"],["White","#FFFFFF","#473D45"]],
+ [["Crayola Orange","#F2733B","#000"],["Sunshine Yellow","#FFC945","#000"]]];
+const sw=(c,txt)=>`<button class="sw" style="background:${c[1]};color:${c[2]||txt}" data-hex="${c[1]}" aria-label="Copy ${c[0]} ${c[1]}"><b>Aa</b><span><em>${c[0]}</em><br>${c[1]}</span></button>`;
+document.getElementById("pairs").innerHTML=pairs.map(([d,l])=>`<div class="pair">${sw(d,l[1])}${sw(l,d[1])}</div>`).join("");
+
+const pats=[["pattern-rings.svg","Rings"],["pattern-dot-grid.svg","Dot grid"],["pattern-dot-triangle.svg","Dot triangle"]];
+document.getElementById("pats").innerHTML=pats.map(([f,n])=>`<div class="tile"><div class="art"><img src="patterns/${f}" alt="${n} pattern"></div><div class="txt"><h3>${n}</h3><small>Mint on white, or a soft tint over a dark</small></div><div class="acts"><a class="btn" href="patterns/${f}" target="_blank" rel="noopener">Open SVG</a><button class="btn dl" data-f="${f}" data-p="1" hidden>Download</button></div></div>`).join("");
+
+const sizes=[
+ ["Sunday screen slide","1920 × 1080 px","Also works for YouTube and Facebook."],
+ ["Sermon lower third","1920 × 1080 px","Transparent PNG, text in the bottom third."],
+ ["Podcast or series square","3000 × 3000 px","Title must read at thumbnail size."],
+ ["Website banner","2800 × 1575 px","Keep words in the middle; phones crop the sides."],
+ ["Instagram or Facebook post","1080 × 1350 px","Or 1080 × 1080 square."],
+ ["Story or reel","1080 × 1920 px","Keep the top and bottom clear of text."],
+ ["Facebook event cover","1920 × 1005 px",""],
+ ["Email header","1200 × 400 px","Logo left, title right."],
+ ["Flyer","A5 or A4","3mm bleed, PDF for the printer."],
+ ["Poster","A3","3mm bleed, PDF for the printer."]];
+document.getElementById("sizeRows").innerHTML=sizes.map(r=>`<tr><td>${r[0]}</td><td class="n">${r[1]}</td><td>${r[2]}</td></tr>`).join("");
+
+const toast=document.getElementById("toast");let tt;
+const say=m=>{toast.textContent=m;toast.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove("on"),1800)};
+document.addEventListener("click",async e=>{
+ const s=e.target.closest(".sw");
+ if(s){try{await navigator.clipboard.writeText(s.dataset.hex);say("Copied "+s.dataset.hex)}catch(_){say(s.dataset.hex+" (copy not allowed here)")}return}
+ const d=e.target.closest(".dl");
+ if(d&&dls){const f=d.dataset.f;try{const r=await fetch((d.dataset.p?"patterns/":"logos/")+f);await dls.save({filename:f,data:await r.blob()});}catch(_){say("Download didn't start: use Full size")}}
+});
+let dls=null;
+if(window.claude&&window.claude.use){window.claude.use("downloads").then(x=>{if(!x)return;dls=x;document.querySelectorAll(".dl").forEach(b=>b.hidden=false)}).catch(()=>{})}
+}
+</script>
+</body>
+</html>

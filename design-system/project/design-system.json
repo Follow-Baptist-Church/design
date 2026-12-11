@@ -12,6 +12,8 @@
  "groups": [
   "Logos",
   "Sub-brands",
+  "Ministries",
+  "Patterns",
   "Brand guides"
  ],
  "assetGroups": {
@@ -136,6 +138,113 @@
      "type": "application/pdf"
     }
    }
+  },
+  "Ministries": {
+   "name": "Ministries",
+   "tile": "m",
+   "order": [
+    "seniors-ministry-green.png",
+    "rubies-green.png",
+    "young-adults-green.png",
+    "little-followers-creche-green.png",
+    "age-and-stage-white.png",
+    "follow-central.png",
+    "asone-clusters.png",
+    "asone-leadership-podcast.png",
+    "asone-text.png",
+    "asone-stamp.png"
+   ],
+   "files": {
+    "seniors-ministry-green.png": {
+     "name": "seniors-ministry-green.png",
+     "blob": "9102a786e3a603f8ceb995efced785f7",
+     "size": 242009,
+     "type": "image/png"
+    },
+    "rubies-green.png": {
+     "name": "rubies-green.png",
+     "blob": "406ab121f533ed5c8556d5f491faf7ee",
+     "size": 44566,
+     "type": "image/png"
+    },
+    "young-adults-green.png": {
+     "name": "young-adults-green.png",
+     "blob": "f4c708872606eb65ecfc82684f08b276",
+     "size": 112269,
+     "type": "image/png"
+    },
+    "little-followers-creche-green.png": {
+     "name": "little-followers-creche-green.png",
+     "blob": "99605b34046535ed4c504645838c454a",
+     "size": 173040,
+     "type": "image/png"
+    },
+    "age-and-stage-white.png": {
+     "name": "age-and-stage-white.png",
+     "blob": "c2b321f884c63db2c1fa5f335647257d",
+     "size": 83659,
+     "type": "image/png"
+    },
+    "follow-central.png": {
+     "name": "follow-central.png",
+     "blob": "f3cdb76bfb17f011c36f2ea5b12e4a8e",
+     "size": 146354,
+     "type": "image/png"
+    },
+    "asone-clusters.png": {
+     "name": "asone-clusters.png",
+     "blob": "e80d0b228531e1070341aec619dcf485",
+     "size": 138464,
+     "type": "image/png"
+    },
+    "asone-leadership-podcast.png": {
+     "name": "asone-leadership-podcast.png",
+     "blob": "268713809f7ebaf48cb6e89ddfc8d39c",
+     "size": 72573,
+     "type": "image/png"
+    },
+    "asone-text.png": {
+     "name": "asone-text.png",
+     "blob": "302285c41faed92640983ba0ab0eccb6",
+     "size": 48919,
+     "type": "image/png"
+    },
+    "asone-stamp.png": {
+     "name": "asone-stamp.png",
+     "blob": "a7fdd9073e221da08c90ed17c8d83bc3",
+     "size": 81884,
+     "type": "image/png"
+    }
+   }
+  },
+  "Patterns": {
+   "name": "Patterns",
+   "tile": "m",
+   "order": [
+    "pattern-rings.svg",
+    "pattern-dot-grid.svg",
+    "pattern-dot-triangle.svg"
+   ],
+   "files": {
+    "pattern-rings.svg": {
+     "name": "pattern-rings.svg",
+     "blob": "d52e79a8d42671cd064e4ed6726c111e",
+     "size": 3729,
+     "type": "image/svg+xml"
+    },
+    "pattern-dot-grid.svg": {
+     "name": "pattern-dot-grid.svg",
+     "blob": "7b56df18e8d54a55f6b60e9c2dd45f78",
+     "size": 7315,
+     "type": "image/svg+xml"
+    },
+    "pattern-dot-triangle.svg": {
+     "name": "pattern-dot-triangle.svg",
+     "blob": "3375ec34a9b9140f8ef0460cd6f824d0",
+     "size": 52281,
+     "type": "image/svg+xml"
+    }
+   }
   }
  },
  "blobs": {},
@@ -144,8 +253,8 @@
  },
  "lastChange": {
   "by": "Claude",
-  "at": "2026-12-11T05:12:53Z",
+  "at": "2026-12-11T05:22:07Z",
   "via": "Claude Code",
-  "note": "Rebuilt from Follow Brand Guide V2.01 (2025) and the 2021 logo files: 28 colour tokens incl. legacy 2019 green, Geomanist/Montserrat type, logos, sub-brands, both guides."
+  "note": "Added ten ministry logos (Seniors, Rubies, Young Adults, Little Followers, Age and Stage, Follow Central, AsONE), the three brand patterns as SVGs, the asone-yellow token, a Design brief section and a Using with Claude section."
  }
 }
