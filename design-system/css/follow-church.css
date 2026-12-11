@@ -1,0 +1,70 @@
+/* Follow Church — CSS custom properties generated from design-system/project/tokens.json */
+/* Fonts: Geomanist (licensed, desktop) falls back to Montserrat. On the web load:
+   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap"> */
+:root {
+  --surface: #FFFFFF;
+  --surface-raised: #FFFFFF;
+  --surface-tint: #DBF0E8;
+  --ink: #473D45;
+  --ink-muted: #707070;
+  --line: #D1D6E8;
+  --brand: #00AD7D;
+  --on-brand: #000000;
+  --link: #1E4F87;
+  --focus-ring: #1E4F87;
+  --follow-green: #00AD7D;
+  --navy-blue: #1E4F87;
+  --burnt-red: #A83D52;
+  --myrtle-green: #3D6E70;
+  --purple-taupe: #473D45;
+  --crayola-orange: #F2733B;
+  --sunshine-yellow: #FFC945;
+  --lavender: #D1D6E8;
+  --pink: #FFDBDB;
+  --light-blue: #C9DEF2;
+  --pastel-orange: #FFE0C9;
+  --mint-green: #DBF0E8;
+  --soft-yellow: #FFEBAF;
+  --black: #000000;
+  --white: #FFFFFF;
+  --logo-grey: #707070;
+  --kids-teal: #2DBDB6;
+  --legacy-green-2019: #8CC440;
+  --font-sans: "Geomanist", "Montserrat", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --space-2: 8px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-full: 9999px;
+}
+[data-theme="dark"] {
+  --surface: #1F1B1E;
+  --surface-raised: #2A2529;
+  --surface-tint: #2A2529;
+  --ink: #FFFFFF;
+  --ink-muted: #B8B0B6;
+  --line: #473D45;
+  --link: #00AD7D;
+  --focus-ring: #00AD7D;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --surface: #1F1B1E;
+    --surface-raised: #2A2529;
+    --surface-tint: #2A2529;
+    --ink: #FFFFFF;
+    --ink-muted: #B8B0B6;
+    --line: #473D45;
+    --link: #00AD7D;
+    --focus-ring: #00AD7D;
+  }
+}
+.text-display { font-family: var(--font-sans); font-size: 56px; line-height: 60px; font-weight: 500; }
+.text-h1 { font-family: var(--font-sans); font-size: 40px; line-height: 44px; font-weight: 500; }
+.text-h2 { font-family: var(--font-sans); font-size: 28px; line-height: 34px; font-weight: 500; }
+.text-h3 { font-family: var(--font-sans); font-size: 20px; line-height: 26px; font-weight: 700; }
+.text-label { font-family: var(--font-sans); font-size: 12px; line-height: 16px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; }
+.text-body { font-family: var(--font-sans); font-size: 16px; line-height: 24px; font-weight: 400; }
+.text-small { font-family: var(--font-sans); font-size: 14px; line-height: 20px; font-weight: 400; }

@@ -1,0 +1,151 @@
+{
+ "v": 3,
+ "layout": "files",
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-11T05:05:40Z"
+ },
+ "title": "Follow Church design system",
+ "namespace": "FollowChurch",
+ "libraries": [],
+ "sections": {},
+ "groups": [
+  "Logos",
+  "Sub-brands",
+  "Brand guides"
+ ],
+ "assetGroups": {
+  "Logos": {
+   "name": "Logos",
+   "tile": "m",
+   "order": [
+    "follow-logo-circle.png",
+    "follow-logo-circle-white.png",
+    "follow-logo-stacked.png",
+    "follow-logo-stacked-white.png",
+    "follow-logo-horizontal.png",
+    "follow-wordmark.png",
+    "follow-circle-symbol.png"
+   ],
+   "files": {
+    "follow-logo-circle.png": {
+     "name": "follow-logo-circle.png",
+     "blob": "2fb940f182f1833c872b10bc0333714f",
+     "size": 48469,
+     "type": "image/png"
+    },
+    "follow-logo-circle-white.png": {
+     "name": "follow-logo-circle-white.png",
+     "blob": "656b4fa545c4d5b589129c958003ca29",
+     "size": 84745,
+     "type": "image/png"
+    },
+    "follow-logo-stacked.png": {
+     "name": "follow-logo-stacked.png",
+     "blob": "de5236ad4b0cc1cbe5da0aa77a24174c",
+     "size": 78974,
+     "type": "image/png"
+    },
+    "follow-logo-stacked-white.png": {
+     "name": "follow-logo-stacked-white.png",
+     "blob": "d515cee69978ce4764463572e5554c1e",
+     "size": 73334,
+     "type": "image/png"
+    },
+    "follow-logo-horizontal.png": {
+     "name": "follow-logo-horizontal.png",
+     "blob": "dc33dfec46eaf50562912a48f82ee6d2",
+     "size": 101242,
+     "type": "image/png"
+    },
+    "follow-wordmark.png": {
+     "name": "follow-wordmark.png",
+     "blob": "410c8ef91a33b6cac45d65bd24e626d8",
+     "size": 64935,
+     "type": "image/png"
+    },
+    "follow-circle-symbol.png": {
+     "name": "follow-circle-symbol.png",
+     "blob": "f42200c684b3518cdff7fdb5da7b80e9",
+     "size": 8962,
+     "type": "image/png"
+    }
+   }
+  },
+  "Sub-brands": {
+   "name": "Sub-brands",
+   "tile": "m",
+   "order": [
+    "follow-kids-circle-teal.png",
+    "follow-youth-green.png",
+    "follow-mens-ministry.png",
+    "follow-womens-ministry.png",
+    "follow-bless-collective.png"
+   ],
+   "files": {
+    "follow-kids-circle-teal.png": {
+     "name": "follow-kids-circle-teal.png",
+     "blob": "91463bd820b8fdd595341a5d9c783629",
+     "size": 351276,
+     "type": "image/png"
+    },
+    "follow-youth-green.png": {
+     "name": "follow-youth-green.png",
+     "blob": "382b6e7ab391f86a266b077c1713b659",
+     "size": 142263,
+     "type": "image/png"
+    },
+    "follow-mens-ministry.png": {
+     "name": "follow-mens-ministry.png",
+     "blob": "9418b737d0b228f90c26963841493e53",
+     "size": 34270,
+     "type": "image/png"
+    },
+    "follow-womens-ministry.png": {
+     "name": "follow-womens-ministry.png",
+     "blob": "90b6603b0f4fdc8342dede723d221d4d",
+     "size": 47245,
+     "type": "image/png"
+    },
+    "follow-bless-collective.png": {
+     "name": "follow-bless-collective.png",
+     "blob": "45185edbf8371bf6a198e7c92f3c9db5",
+     "size": 69015,
+     "type": "image/png"
+    }
+   }
+  },
+  "Brand guides": {
+   "name": "Brand guides",
+   "tile": "s",
+   "order": [
+    "follow-brand-guide-v2.01-2025.pdf",
+    "follow-brand-guide-v1.0-2019.pdf"
+   ],
+   "files": {
+    "follow-brand-guide-v2.01-2025.pdf": {
+     "name": "follow-brand-guide-v2.01-2025.pdf",
+     "blob": "2d077249c1aacc62b432a7f71d875f49",
+     "size": 848115,
+     "type": "application/pdf"
+    },
+    "follow-brand-guide-v1.0-2019.pdf": {
+     "name": "follow-brand-guide-v1.0-2019.pdf",
+     "blob": "9f34ff325a6c2a5d8eabf8a67f3206cf",
+     "size": 1089890,
+     "type": "application/pdf"
+    }
+   }
+  }
+ },
+ "blobs": {},
+ "docs": {
+  "sections": []
+ },
+ "lastChange": {
+  "by": "Claude",
+  "at": "2026-12-11T05:12:53Z",
+  "via": "Claude Code",
+  "note": "Rebuilt from Follow Brand Guide V2.01 (2025) and the 2021 logo files: 28 colour tokens incl. legacy 2019 green, Geomanist/Montserrat type, logos, sub-brands, both guides."
+ }
+}

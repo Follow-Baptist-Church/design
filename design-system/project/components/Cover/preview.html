@@ -1,0 +1,55 @@
+<!-- @dsCard height=320 -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Follow Church</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500&display=swap">
+<style>
+  html, body { margin:0; height:100%; }
+  body { background:var(--surface); color:var(--ink); font-family:"Geomanist", "Montserrat", system-ui, sans-serif; overflow:hidden; }
+  .cover { position:relative; height:320px; overflow:hidden; }
+  .art { position:absolute; top:0; left:480px; width:480px; height:320px; overflow:hidden; }
+  .art svg { display:block; width:480px; height:320px; }
+  .green { fill:var(--follow-green); }
+  .navy { fill:var(--navy-blue); }
+  .mint { fill:var(--mint-green); }
+  .sun { fill:var(--sunshine-yellow); }
+  .blk { rx:var(--radius-md); }
+  .dot { fill:var(--mint-green); }
+  .words { position:absolute; left:var(--space-8); bottom:var(--space-8); max-width:440px; }
+  .name { margin:0; font-size:104px; line-height:.95; font-weight:500; letter-spacing:-.02em; color:var(--ink); }
+  .tag { margin:var(--space-2) 0 0 4px; font-size:14px; line-height:20px; color:var(--ink-muted); }
+</style>
+</head>
+<body>
+<div class="cover">
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 480 320" width="480" height="320">
+<!--
+  blocks      follow-green 176×280 slab bled off the top (the colour every logo wears, largest) · navy-blue 128×152 (a brand dark) · mint-green 144×216 bleeding off the right (the brand light the patterns are drawn in) · sunshine-yellow disc r=40 (the circle device of the primary logo) — ≈35% of 960×320
+  arrangement one tall green slab with satellites, bottoms on one line space-8 above the edge, space-4 gutters; the yellow disc sits on the mint block's top-left corner
+  pattern     dot field from the guide's Patterns page ("used sparingly and with discretion"): 4×6 mint dots, r=6, at a space-6 pitch, cut into the green slab
+  scales      sides in space-2 multiples; gutters space-4; dot pitch space-6; corners radius-md; disc and dots radius-full
+-->
+<rect class="green blk" x="16" y="-16" width="176" height="280" rx="8"/>
+<rect class="navy blk" x="208" y="112" width="128" height="152" rx="8"/>
+<rect class="mint blk" x="352" y="48" width="144" height="216" rx="8"/>
+<circle class="sun" cx="352" cy="56" r="40"/>
+<g class="dots">
+<circle class="dot" cx="56" cy="120" r="6"/><circle class="dot" cx="80" cy="120" r="6"/><circle class="dot" cx="104" cy="120" r="6"/><circle class="dot" cx="128" cy="120" r="6"/>
+<circle class="dot" cx="56" cy="144" r="6"/><circle class="dot" cx="80" cy="144" r="6"/><circle class="dot" cx="104" cy="144" r="6"/><circle class="dot" cx="128" cy="144" r="6"/>
+<circle class="dot" cx="56" cy="168" r="6"/><circle class="dot" cx="80" cy="168" r="6"/><circle class="dot" cx="104" cy="168" r="6"/><circle class="dot" cx="128" cy="168" r="6"/>
+<circle class="dot" cx="56" cy="192" r="6"/><circle class="dot" cx="80" cy="192" r="6"/><circle class="dot" cx="104" cy="192" r="6"/><circle class="dot" cx="128" cy="192" r="6"/>
+<circle class="dot" cx="56" cy="216" r="6"/><circle class="dot" cx="80" cy="216" r="6"/><circle class="dot" cx="104" cy="216" r="6"/><circle class="dot" cx="128" cy="216" r="6"/>
+<circle class="dot" cx="56" cy="240" r="6"/><circle class="dot" cx="80" cy="240" r="6"/><circle class="dot" cx="104" cy="240" r="6"/><circle class="dot" cx="128" cy="240" r="6"/>
+</g>
+</svg>
+</div>
+<div class="words">
+<h1 class="name">Follow<br>Church</h1>
+<p class="tag">Follow Jesus, in our community, for his glory!</p>
+</div>
+</div>
+</body>
+</html>
