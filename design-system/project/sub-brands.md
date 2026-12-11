@@ -6,7 +6,7 @@ Follow's ministries carry their own marks. They all sit under the Follow brand, 
 
 - **Lead with Follow.** On anything public, the Follow logo appears somewhere: corner, footer or end slide. The ministry mark is the hero and Follow is the signature.
 - **One ministry mark per piece**, unless the piece is a list of ministries.
-- **Same logo rules as the main logo:** don't recolour, stretch, outline or add effects. The minimum size is 10mm wide. Clear space is at least 25% of the mark's height.
+- **Same logo rules as the main logo:** don't recolour, stretch, outline or add effects. Sign off with the F circle when the Follow logo is small. Minimum size is 10mm wide. Clear space is at least 25% of the mark's height.
 - **Colour:** most marks are Follow Green (#00AD7D). Use the green version on white or light backgrounds and the white version on dark or photo backgrounds. Kids and AsONE are the exceptions; see their rows.
 - **Type next to the mark** is Geomanist (or Montserrat), not the lettering inside the logo.
 

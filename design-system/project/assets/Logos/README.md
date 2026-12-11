@@ -8,6 +8,6 @@ From SharePoint › MEDIA › BRANDING › Logos › Follow Baptist Church - 202
 - `follow-logo-stacked-white.png`: reversed stacked logo for dark backgrounds and photos.
 - `follow-logo-horizontal.png`: "follow" beside BAPTIST CHURCH, for wide spaces.
 - `follow-wordmark.png`: "follow" alone.
-- `follow-circle-symbol.png`: the "f" in a green disc, for avatars and favicons.
+- `follow-circle-symbol.png`: the F circle. Use it for every small logo (under 25mm or 120px): avatars, favicons, corner marks, footers.
 
-Minimum 10mm wide. Clear space: 25% of the mark's height (circle) or the height of "ow" (wordmarks). Never recolour, outline, stretch, crop or add effects. SVG, AI and TIF masters are in the same SharePoint folder.
+Full logos at least 25mm or 120px wide; below that use the F circle (minimum 10mm or 32px). Clear space: 25% of the mark's height (circle) or the height of "ow" (wordmarks). Never recolour, outline, stretch, crop or add effects. SVG, AI and TIF masters are in the same SharePoint folder.

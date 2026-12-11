@@ -10,7 +10,7 @@ When you make anything for Follow Church, do all of these:
 2. **One light/dark pair per piece.** Text on a dark is its paired light or white; text on a light is its paired dark. Check contrast: the brand book lists the pairs that pass.
 3. **Never** set Follow Green, Sunshine Yellow, Crayola Orange or Kids Teal as text on white, or white text on them below display size. Black on them is fine.
 4. **Type:** Geomanist, falling back to Montserrat (load it from Google Fonts on the web). Headlines use weight 500, small headlines 700, body 400. Labels and footers are 700 in spaced capitals.
-5. **Logos:** use the files in `assets/` exactly as supplied. Don't redraw, recolour, crop, stretch or trace a logo, and don't invent a logo for a group that has none.
+5. **Logos:** use the files in `assets/` exactly as supplied. When the logo is small (under 25mm or 120px wide, e.g. a corner mark, avatar, favicon or footer), use the F circle `follow-circle-symbol.png`, never the full circle logo. Don't redraw, recolour, crop, stretch or trace a logo, and don't invent a logo for a group that has none.
 6. **Patterns:** use the SVGs in `assets/Patterns/`, one per piece, small and at an edge, recoloured only by changing their fill to a token colour.
 7. **Voice:** conversational, approachable, empathetic, encouraging. Short headlines ending in a full stop, a plain call to action with a go.follow.church link, Australian English.
 8. **Don't invent facts.** Never make up dates, times, venues, names, Bible references, links, quotes or statistics. Leave a clearly marked placeholder ([DATE], [LINK]) and say so.

@@ -27,8 +27,8 @@ The logo is the hand-lettered **follow** wordmark, alone or locked up with BAPTI
 - **Primary:** the circle logo, the white wordmark lockup inside a `follow-green` disc (`follow-logo-circle.png`).
 - **Secondary:** the stacked lockup, the horizontal lockup and the wordmark alone, used interchangeably as the space suits. They're single-colour in `logo-grey` (#707070).
 - **White:** reversed versions for dark backgrounds or photos.
-- **Symbol:** the hand-drawn "f" in a green disc (`follow-circle-symbol.png`), for avatars and favicons.
-- **Minimum size:** 10mm wide.
+- **F circle (symbol):** the hand-drawn "f" in a green disc (`follow-circle-symbol.png`). Use it **whenever the logo is small**: under 25mm wide in print or 120px on screen. That covers profile pictures, favicons, app icons, watermarks, social post corners, slide corners, email signatures and footers. At that size the words in the full circle logo can't be read.
+- **Size:** the full circle logo and lockups only from 25mm or 120px wide. The F circle can go down to 10mm or 32px.
 - **Clear space:** at least 25% of the logomark's height around the circle logo. Around a wordmark, at least the height of the letters "ow" in "follow".
 - **Don't:** change the logo's colours, add drop shadows, glows or bevels, move its parts, stretch, squash or skew it, outline it, crop it, or put it on a background that makes it hard to read.
 

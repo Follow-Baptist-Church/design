@@ -253,8 +253,8 @@
  },
  "lastChange": {
   "by": "Claude",
-  "at": "2026-12-11T05:22:07Z",
+  "at": "2026-12-11T14:40:00Z",
   "via": "Claude Code",
-  "note": "Added ten ministry logos (Seniors, Rubies, Young Adults, Little Followers, Age and Stage, Follow Central, AsONE), the three brand patterns as SVGs, the asone-yellow token, a Design brief section and a Using with Claude section."
+  "note": "Small logos (under 25mm or 120px) use the F circle symbol, not the full circle logo."
  }
 }

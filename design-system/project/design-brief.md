@@ -36,11 +36,11 @@ Make the master at the largest size, then adapt it. Sizes marked **church** are 
 | Email header | 1200 × 400 | Used in church emails, e.g. the Life Group Leaders header. Logo left, title right. |
 | Flyer | A5 (148 × 210mm) or A4 (210 × 297mm) | Print with 3mm bleed and a 5mm safe area. Export PDF/X at 300 dpi. |
 | Poster | A3 (297 × 420mm) | As flyer. |
-| Avatar or favicon | 512 × 512 | Use `follow-circle-symbol.png`. |
+| Avatar or favicon | 512 × 512 | Use the F circle (`follow-circle-symbol.png`). |
 
 ## 3. Layout recipes
 
-Every piece is built from the same parts: **photo block, colour block (one light/dark pair), headline, call to action, footer line, logo**. Pick a recipe, then fill it.
+Small logo corners (slides, socials, lower thirds, footers) always use the F circle. Every piece is built from the same parts: **photo block, colour block (one light/dark pair), headline, call to action, footer line, logo**. Pick a recipe, then fill it.
 
 **A. Split (default).** Photo on one half, colour block on the other. The headline goes on the colour block, with the call to action under it and the logo in the block's bottom corner. Works at 16:9, square and A-sizes.
 
@@ -97,7 +97,7 @@ Keep it to one headline, at most two sizes of supporting text, and no more than 
 - [ ] Uses the current green #00AD7D (not lime #8CC440).
 - [ ] Geomanist, or Montserrat where Geomanist isn't available. No other fonts (ministry logos excepted).
 - [ ] One light/dark pair, with patterns used sparingly.
-- [ ] The Follow logo is present, unaltered and at least 10mm wide, with clear space.
+- [ ] The Follow logo is present, unaltered and with clear space. If it's small (under 25mm or 120px), it's the F circle, not the full circle logo.
 - [ ] Spelling, dates, times and links have been checked by a second person.
 - [ ] Exported at the right size and format (PNG for screens, PDF for print, transparent PNG for lower thirds).
 - [ ] Named clearly: `YYYY-MM-DD_title_format.ext`, e.g. `2025-03-09_journey_slide.png`.
