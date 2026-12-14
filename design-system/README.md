@@ -2,9 +2,9 @@
 
 The Follow Baptist Church brand as tokens, rules and assets. It's built from the **Follow Brand Guide V2.01 (2025)** and the 2021 logo files (SharePoint › FOLLOWCHURCHADMIN › MEDIA › BRANDING).
 
-Public-facing brand page for church members: `site/` (the "Follow brand basics" artifact, https://claude.ai/artifact/Lg3kW1DabHVCBXmQ7tp2Xq).
+The public [Brand basics page](https://tools.follow.church/brand/) is served by Follow Tools. Its standalone source is in [site/](../site/).
 
-Live, browsable version: the "Follow Church design system" artifact in Claude (https://claude.ai/artifact/Mac81HWv1fw4c1WXAM5x2D).
+The full brand book, tokens and assets are maintained in [project/](project/).
 
 ## What's here
 
@@ -34,5 +34,3 @@ a { color: var(--link); }
 ```
 
 Set `data-theme="dark"` on `<html>` to force dark, or let `prefers-color-scheme` decide.
-
-`project/` mirrors the artifact's files, so it can be republished with Claude.
