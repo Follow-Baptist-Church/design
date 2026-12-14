@@ -100,6 +100,10 @@ Spacing runs in 8px steps (`space-2` to `space-8`). Corners are small: `radius-s
 
 Follow Kids, Little Followers, Follow Youth, Young Adults, Men's and Women's ministries, Seniors, Rubies, Age and Stage, Follow Central, AsONE and Follow Bless Collective (bless.org.au) each have their own mark. See the **Sub-brands** section, `assets/Sub-brands/` and `assets/Ministries/`.
 
+### Ezra
+
+Ezra is Follow’s AI assistant for volunteers. The [hand-lettered wordmark](assets/Sub-brands/ezra-wordmark.svg) is the primary mark. Use the [green e circle](assets/Sub-brands/ezra-circle-symbol.svg) for app icons, avatars and other small placements. The circle uses the same lowercase **e** as the wordmark. See the [Ezra usage rules](sub-brands.md#ezra) for sizing and how to place it alongside the Follow **f**.
+
 ## Making things
 
 - **Design brief:** how to request a design, every format and size, layout recipes and pre-send checklists.
