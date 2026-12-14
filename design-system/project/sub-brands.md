@@ -34,6 +34,15 @@ Follow's ministries carry their own marks. They all sit under the Follow brand, 
 
 The Men's, Women's and Seniors marks share the Follow circle device. Keep them in Follow Green and give them the same clear space as the main circle logo.
 
+## Ezra
+
+Ezra is Follow’s AI assistant for volunteers. The name draws on Ezra’s commitment to studying, practising and teaching God’s law. [Ezra 7:10](https://www.biblegateway.com/passage/?search=Ezra%207%3A10&version=NIV)
+
+- Use the [Ezra wordmark](assets/Sub-brands/ezra-wordmark.svg) in Logo Grey (#707070) on white or a light background. Use it from 120 px wide on screen or 25 mm in print.
+- Use the [e circle](assets/Sub-brands/ezra-circle-symbol.svg) for app icons, avatars and other small placements. The white **e** is lifted from the wordmark and sits in a Follow Green (#00AD7D) disc. The artwork was checked at 16, 24, 32, 44 and 64 px.
+- Keep clear space of at least one-quarter of the visible mark height and use the artwork at its original proportions. When both marks appear, the Ezra **e** identifies the assistant and the Follow **f** identifies the church.
+- Introduce it as “Follow’s AI assistant for volunteers”. Use Geomanist, or Montserrat on the web, for text that accompanies the artwork.
+
 ## When there's no mark
 
 Many groups (life groups, prayer, worship team, serving teams) have no logo. Don't make one. Use the Follow logo with the group's name set as a Geomanist Bold label or small headline, on one light/dark pair from the palette. If a ministry wants a new mark, raise it with the church office so it can be designed once and added here.

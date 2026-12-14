@@ -12,6 +12,7 @@ Live, browsable version: the "Follow Church design system" artifact in Claude (h
 | --- | --- |
 | `project/README.md` | The brand book: tone of voice, logo rules, colour pairings, type, patterns. Start here. |
 | `project/sub-brands.md` | Every ministry mark: Kids, Little Followers, Youth, Young Adults, Men's, Women's, Seniors, Rubies, Age and Stage, Follow Central, AsONE, Follow Bless Collective (bless.org.au). |
+| [Ezra](project/sub-brands.md#ezra) | Wordmark and green e circle for Follow’s AI assistant for volunteers. |
 | `project/design-brief.md` | How to request a design, every format and size, layout recipes, accessibility and pre-send checklists. |
 | `project/using-with-claude.md` | Rules for AI agents and ready-made prompts. |
 | `project/legacy-2019.md` | The 2019 guide and what changed (Follow Green #8CC440 → #00AD7D). |
